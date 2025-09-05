@@ -61,7 +61,7 @@ DB_CONFIG = {
     'database': 'oinc', 'port': 3306, 'charset': 'utf8mb4',
     'autocommit': True
 }
-LOGIN_URL = "http://170.249.199.115/Vistas/Privado/Login.aspx"
+LOGIN_URL = "https://app.oinc.com.co/Vistas/Privado/Login.aspx"
 SERVER_IP = "170.249.199.115"
 USER = "816003954"; PASSWORD = "816003954"
 LOGIN_USER_ID = "_Usuario-inputEl"; LOGIN_PASS_ID = "_Password-inputEl"; LOGIN_BUTTON_ID = "Button1-btnEl"
