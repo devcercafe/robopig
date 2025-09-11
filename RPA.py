@@ -57,10 +57,16 @@ if os.path.exists(DOWNLOAD_DIR): print(f"Directorio de descarga CREADO o YA EXIS
 if os.path.exists(LOG_DIR): print(f"Directorio de logs CREADO o YA EXISTÍA: {LOG_DIR}")
 
 DB_CONFIG = {
-    'host': '192.168.9.41',  'user': 'DEV_USER', 'password': 'DEV-USER12345',
-    'database': 'oinc', 'port': 3306, 'charset': 'utf8mb4',
-    'autocommit': True
+    'host': 'Product_host',
+    'user': 'USER',
+    'password': 'password',
+    'database': 'Data_base',
+    'port': 3306,
+    'charset': 'utf8mb4',
+    'autocommit': True,
 }
+
+
 LOGIN_URL = "https://app.oinc.com.co/Vistas/Privado/Login.aspx"
 SERVER_IP = "170.249.199.115"
 USER = "816003954"; PASSWORD = "816003954"
